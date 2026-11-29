@@ -1,7 +1,7 @@
 # MetabolismMath
 
 <!-- site-summary:start -->
-<!-- This section is this project's card on https://mendus59.github.io and is copied there daily.
+<!-- This section is this project's card on https://patmendus.com and is copied there daily.
      Keep it true of what's on main: one plain-text summary line (max 160 characters), then 1-6 short bullets.
      See CLAUDE.md ("Site summary"). -->
 Estimate how a vitamin or supplement is metabolized from its chemical structure, right in the browser.
@@ -18,7 +18,7 @@ Estimate how a vitamin or supplement is metabolized from its chemical structure,
 
 A browser-based calculator that estimates how a vitamin or supplement is metabolized from its chemical composition.
 
-**Live site:** https://mendus59.github.io/MetabolismMath/
+**Live site:** https://patmendus.com/MetabolismMath/
 
 ## What it does
 
